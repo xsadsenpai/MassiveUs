@@ -1,0 +1,7 @@
+﻿services:
+  massiveuscontroller:
+    image: massiveuscontroller
+    build:
+      context: .
+      dockerfile: MassiveUsController/Dockerfile
+
